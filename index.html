@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavindu Hansaka | IT Student &amp; Aspiring Software Developer</title>
+
+  <!-- SEO Metadata -->
+  <meta name="description" content="Personal developer portfolio of Kavindu Hansaka — IT Student and Aspiring Software Developer. Explore skills, sample projects, education, CV, and contact details.">
+  <meta name="keywords" content="Kavindu Hansaka, IT Student, Aspiring Software Developer, Web Developer, Portfolio, HTML, CSS, JavaScript, C#, SQL, Python">
+  <meta name="author" content="Kavindu Hansaka">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Kavindu Hansaka | IT Student &amp; Aspiring Software Developer">
+  <meta property="og:description" content="Explore the portfolio of Kavindu Hansaka, featuring technical skills, sample software projects, downloadable CV, and contact details.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Anti-Flash Theme Initialization (runs synchronously before first paint) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('kavindu-portfolio-theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.style.colorScheme = theme;
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        document.documentElement.style.colorScheme = 'dark';
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts with graceful fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Portfolio Preloader -->
+  <div id="preloader" class="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader-content">
+      <div class="preloader-logo">KH<span>.</span></div>
+      <div class="preloader-track"><span class="preloader-progress"></span></div>
+      <p>LOADING PORTFOLIO...</p>
+    </div>
+  </div>
+  <div id="snow-container"></div>
+  <div class="mouse-glow"></div>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Ambient Background Glow Orbs -->
+  <div class="bg-ambient" aria-hidden="true">
+    <span class="bg-orb bg-orb-1"></span>
+    <span class="bg-orb bg-orb-2"></span>
+    <span class="bg-orb bg-orb-3"></span>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand" aria-label="Kavindu Hansaka Home">
+        <span class="brand-mark" aria-hidden="true">KH</span>
+        <span class="brand-text">Kavindu<span class="brand-accent">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#cv" class="nav-link">CV</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button: Sun icon for Light Mode, Moon icon for Dark Mode -->
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Switch to Light Mode"
+          aria-pressed="false"
+          title="Toggle Dark / Light Mode"
+        >
+          <span class="theme-toggle-track" aria-hidden="true">
+            <span class="theme-icon theme-icon-sun" title="Light Mode">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2"></path>
+                <path d="M12 20v2"></path>
+                <path d="m4.93 4.93 1.41 1.41"></path>
+                <path d="m17.66 17.66 1.41 1.41"></path>
+                <path d="M2 12h2"></path>
+                <path d="M20 12h2"></path>
+                <path d="m6.34 17.66-1.41 1.41"></path>
+                <path d="m19.07 4.93-1.41 1.41"></path>
+              </svg>
+            </span>
+            <span class="theme-icon theme-icon-moon" title="Dark Mode">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+              </svg>
+            </span>
+            <span class="theme-toggle-thumb"></span>
+          </span>
+          <span class="theme-toggle-label" id="theme-toggle-label">Dark</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HOME / HERO SECTION ==================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>IT Student &middot; Aspiring Software Developer</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Kavindu Hansaka</span>
+          </h1>
+
+          <p class="hero-subtitle">IT Student | Aspiring Software Developer</p>
+
+          <!-- EDITABLE: Replace or expand this introduction as your career grows -->
+          <p class="hero-description">
+            An enthusiastic Information Technology student passionate about building clean,
+            user-friendly web interfaces, structured software systems, and reliable database-driven
+            applications. Continuously learning modern development tools and best practices.
+          </p>
+
+          <div class="hero-cta">
+            <a href="documents/cv.pdf" download="Kavindu-Hansaka-CV.pdf" class="btn btn-primary" id="hero-download-cv">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Media Links">
+            <a href="https://www.linkedin.com/in/kavindu-hansaka-09a5a4366" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Kavindu Hansaka LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="https://github.com/hansakak" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Kavindu Hansaka GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="mailto:hansakak620@gmail.com" class="social-pill" aria-label="Email Kavindu Hansaka">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>hansakak620@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame glass-card">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <!-- EDITABLE: Replace images/profile-placeholder.svg with your own photo (e.g. images/profile.jpg) -->
+            <img
+              src="images/profile-placeholder.svg"
+              alt="Profile image placeholder for Kavindu Hansaka"
+              class="profile-image"
+              width="400"
+              height="400"
+            >
+            <div class="profile-tag profile-tag-top glass-chip">
+              <span class="chip-dot"></span>
+              <span>Clean UI &amp; Code</span>
+            </div>
+            <div class="profile-tag profile-tag-bottom glass-chip">
+              <span>Full-Stack Learner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get To Know Me</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            My background, interests, and aspirations as an Information Technology student.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-card reveal">
+            <div class="card-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3>Professional Introduction</h3>
+            <p>
+              I am <strong>Kavindu Hansaka</strong>, an IT student focused on software development,
+              system analysis, and modern web design. I enjoy turning real-world requirements into
+              structured, maintainable code and intuitive interfaces.
+            </p>
+          </article>
+
+          <article class="glass-card about-card reveal">
+            <div class="card-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3>Personal Interests</h3>
+            <!-- EDITABLE: Update with your personal tech and non-tech interests -->
+            <ul class="styled-list">
+              <li>Frontend web development and responsive UI design</li>
+              <li>Desktop application architecture and database design</li>
+              <li>Problem solving and learning new programming languages</li>
+              <li><em>Market Analysis and Financial Market Research</em></li>
+            </ul>
+          </article>
+
+          <article class="glass-card about-card reveal">
+            <div class="card-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <h3>Career Objectives</h3>
+            <p>
+              To grow into a skilled software developer by strengthening my foundations in
+              full-stack web technologies, object-oriented programming, and SQL databases while
+              contributing to collaborative academic and industry software projects.
+            </p>
+          </article>
+
+          <article class="glass-card about-card reveal">
+            <div class="card-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+              </svg>
+            </div>
+            <div class="card-title-row">
+              <h3>Personal Background</h3>
+            </div>
+            <!-- EDITABLE: Replace placeholder text with your genuine personal background -->
+            <p>
+              I am an enthusiastic IT undergraduate passionate about technology and software development.
+              I am fluent in Sinhala and English and enjoy learning new technologies, solving problems,
+              and developing creative solutions. I value teamwork, communication, and continuous learning
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Path</span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">
+            Bachelor of Information and Communication Technology &mdash; University Of Vavuniya.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <!-- EDITABLE EDUCATION CARD 01 -->
+          <article class="glass-card edu-card reveal">
+            <div class="edu-header">
+              <span class="edu-period">2024 &ndash; Present</span>
+              <span class="placeholder-badge">Undergraduate</span>
+            </div>
+            <h3 class="edu-degree">Bachelor of Information and Communication Technology</h3>
+            <p class="edu-institution">University Of Vavuniya</p>
+            <p class="edu-summary">
+              Currently pursuing a degree in Information and Communication Technology, developing knowledge and practical skills in software development, computer systems, networking, and modern web technologies.
+            </p>
+            <div class="edu-coursework">
+              <h4>Relevant Coursework</h4>
+              <div class="tag-list">
+                <span class="tech-tag">System Analysis &amp; Design</span>
+                <span class="tech-tag">Object-Oriented Programming</span>
+                <span class="tech-tag">Computer Graphics</span>
+                <span class="tech-tag">Computer Networks</span>
+                <span class="tech-tag">Web Technologies</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDITABLE EDUCATION CARD 02 -->
+          <article class="glass-card edu-card reveal">
+            <div class="edu-header">
+              <span class="edu-period">2021 &ndash; 2023</span>
+              <span class="placeholder-badge">Completed</span>
+            </div>
+            <h3 class="edu-degree">G.C.E. Advanced Level – Technology Stream</h3>
+            <p class="edu-institution">Piliyandala Darmaraja Collage</p>
+            <p class="edu-summary">
+              Studied technology-related subjects with a focus on engineering principles, applied science, information technology, and communication systems.
+            </p>
+            <div class="edu-coursework">
+              <h4>Subjects</h4>
+              <div class="tag-list">
+                <span class="tech-tag">Engineering Technology (ET)</span>
+                <span class="tech-tag">Science for Technology (SFT)</span>
+                <span class="tech-tag">Information & Communication Technology (ICT)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 class="section-title">Technical &amp; <span class="gradient-text">Soft Skills</span></h2>
+          <p class="section-subtitle">
+            Core technologies and collaborative strengths I apply across academic and personal development work.
+          </p>
+        </div>
+
+        <div class="skills-group reveal">
+          <h3 class="skills-group-title">Technical Skills</h3>
+          <div class="skills-grid">
+            <!-- Skill 1: HTML -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-html" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>HTML</h4>
+                <span class="skill-category">Frontend Markup</span>
+              </div>
+              <p>Semantic document structure, accessible forms, and SEO-friendly page layouts.</p>
+            </article>
+
+            <!-- Skill 2: CSS -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-css" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M3 9h18"></path>
+                  <path d="M9 21V9"></path>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>CSS</h4>
+                <span class="skill-category">Styling &amp; Layout</span>
+              </div>
+              <p>Responsive Flexbox and Grid systems, theme variables, animations, and modern UI styling.</p>
+            </article>
+
+            <!-- Skill 3: JavaScript -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-js" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>JavaScript</h4>
+                <span class="skill-category">Client Interactivity</span>
+              </div>
+              <p>DOM manipulation, event handling, form validation, state persistence, and UI logic.</p>
+            </article>
+
+            <!-- Skill 4: C# -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-csharp" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8"></path>
+                  <path d="M12 18v3"></path>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>C#</h4>
+                <span class="skill-category">Desktop &amp; OOP</span>
+              </div>
+              <p>Object-oriented application logic and Windows Forms desktop interfaces.</p>
+            </article>
+
+            <!-- Skill 5: SQL -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-sql" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>SQL</h4>
+                <span class="skill-category">Relational Databases</span>
+              </div>
+              <p>Schema design, relational queries, CRUD data operations, and SQL Server integration.</p>
+            </article>
+
+            <!-- Skill 6: Python -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-python" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 17l6-6-6-6"></path>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>Python</h4>
+                <span class="skill-category">General Programming</span>
+              </div>
+              <p>Algorithmic problem solving, scripting, data structures, and clean modular code.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="skills-group reveal">
+          <h3 class="skills-group-title">Soft Skills</h3>
+          <div class="skills-grid skills-grid-soft">
+            <!-- Skill 7: Communication -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-soft" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>Communication</h4>
+                <span class="skill-category">Interpersonal</span>
+              </div>
+              <p>Clear technical documentation, active listening, and structured requirement sharing.</p>
+            </article>
+
+            <!-- Skill 8: Teamwork -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-soft" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>Teamwork</h4>
+                <span class="skill-category">Collaboration</span>
+              </div>
+              <p>Collaborating effectively in group assignments, shared repositories, and peer reviews.</p>
+            </article>
+
+            <!-- Skill 9: Problem Solving -->
+            <article class="glass-card skill-card">
+              <div class="skill-icon skill-icon-soft" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 18h6"></path>
+                  <path d="M10 22h4"></path>
+                  <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+                </svg>
+              </div>
+              <div class="skill-meta">
+                <h4>Problem Solving</h4>
+                <span class="skill-category">Analytical Thinking</span>
+              </div>
+              <p>Breaking complex system challenges into logical steps and debugging systematically.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION (EXACTLY 3 CARDS) ==================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Preview images, descriptions, technologies, and repository links with my project details.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- ==================== PROJECT 01 ==================== -->
+          <!-- EDITABLE SAMPLE PROJECT 01: Update image, title, description, features, technologies, and GitHub URL -->
+          <article class="glass-card project-card reveal" data-project-id="01">
+            <div class="project-media">
+              <img
+                src="images/project-01.svg"
+                alt="Student Management System preview placeholder"
+                class="project-image"
+                width="640"
+                height="380"
+              >
+              <span class="project-number">01</span>
+              <span class="project-status-badge">Launched</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">VKEHI VPN Website</h3>
+              <p class="project-description">
+                A modern VPN service website developed as a Group Project, designed to provide secure,
+                fast and reliable internet connectivity. The platform features ISP-specific
+                VPN packages, subscription plans and an online ordering system.
+              </p>
+
+              <div class="project-features">
+                <strong>Key Features:</strong>
+                <span>Responsive design, VPN subscription plans, ISP-based package selection, Google authentication, customer dashboard, admin panel and WhatsApp support.</span>
+              </div>
+
+              <div class="tag-list" aria-label="Technologies used">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">SQL Server</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <!-- EDITABLE: Replace href with the specific GitHub repository URL for this project -->
+              <a
+                href="https://www.vpn.vkehi.store"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm project-link"
+              >
+                <span>Website Link</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- ==================== PROJECT 02 ==================== -->
+          <!-- EDITABLE SAMPLE PROJECT 02: Update image, title, description, features, technologies, and GitHub URL -->
+          <article class="glass-card project-card reveal" data-project-id="02">
+            <div class="project-media">
+              <img
+                src="images/project-02.svg"
+                alt="Restaurant Website preview placeholder"
+                class="project-image"
+                width="640"
+                height="380"
+              >
+              <span class="project-number">02</span>
+              <span class="project-status-badge">Coming Soon</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Restaurant Website</h3>
+              <p class="project-description">
+                A modern restaurant website featuring food categories, menu items and contact information.
+              </p>
+
+              <div class="project-features">
+                <strong>Key Features:</strong>
+                <span>Responsive design, food menu and attractive UI.</span>
+              </div>
+
+              <div class="tag-list" aria-label="Technologies used">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <!-- EDITABLE: Replace href with the specific GitHub repository URL for this project -->
+              <a
+                href="https://hansakak.github.io/The-Taste-Hub/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm project-link"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                </svg>
+                <span>GitHub Link</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- ==================== PROJECT 03 ==================== -->
+          <!-- EDITABLE SAMPLE PROJECT 03: Update image, title, description, features, technologies, and GitHub URL -->
+          <article class="glass-card project-card reveal" data-project-id="03">
+            <div class="project-media">
+              <img
+                src="images/project-03.svg"
+                alt="Personal Portfolio Website preview placeholder"
+                class="project-image"
+                width="640"
+                height="380"
+              >
+              <span class="project-number">03</span>
+              <span class="project-status-badge">Coming Soon</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Computer Parts & Accessories Website</h3>
+              <p class="project-description">
+               A modern e-commerce website featuring computer components, accessories, product categories and essential shopping information.
+              </p>
+
+              <div class="project-features">
+                <strong>Key Features:</strong>
+                <span>Responsive design, product categories, computer hardware showcase and attractive user-friendly UI.</span>
+              </div>
+
+              <div class="tag-list" aria-label="Technologies used">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <!-- EDITABLE: Replace href with the specific GitHub repository URL for this project -->
+              <a
+                href="https://hansakak.github.io/Nexa-Tech/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm project-link"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                </svg>
+                <span>GitHub Link</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & ACTIVITIES SECTION ==================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Growth &amp; Involvement</span>
+          <h2 class="section-title">Experience &amp; <span class="gradient-text">Activities</span></h2>
+          <p class="section-subtitle">
+            Work experience and volunteering.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Work Experience Placeholder -->
+          <article class="glass-card exp-card reveal">
+            <div class="exp-top">
+              <div class="card-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <span class="placeholder-badge">2023</span>
+            </div>
+            <h3>Work Experience</h3>
+            <p class="exp-meta">Web Developer &middot; CityTrack &middot;</p>
+            <p class="exp-desc">
+              Worked as a Web Developer at CityTrack, contributing to the development
+              and maintenance of web-based solutions. Gained practical industry experience
+              in website development, responsive design and creating user-friendly web interfaces.
+            </p>
+            <a
+            href="https://citytrack.lk/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline btn-sm project-link"
+            >
+               <span>Website Link</span>
+            </a>
+          </article>
+
+          <!-- Volunteering Placeholder -->
+          <article class="glass-card exp-card reveal">
+            <div class="exp-top">
+              <div class="card-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </div>
+              <span class="placeholder-badge">2024</span>
+            </div>
+            <h3>Volunteering</h3>
+            <p class="exp-meta">Leo Club Member &middot; University Of Vavuniya &middot;</p>
+            <p class="exp-desc">
+              Actively participate in community service projects,
+              social awareness programs and university volunteering activities.
+              Contribute to community development while developing teamwork, leadership and communication skills.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CV SECTION ==================== -->
+    <section id="cv" class="section section-alt">
+      <div class="container">
+        <div class="cv-banner glass-card reveal">
+          <div class="cv-info">
+            <span class="section-eyebrow">Curriculum Vitae</span>
+            <h2 class="section-title">Download My <span class="gradient-text">CV</span></h2>
+            <p class="cv-description">
+              Access a PDF copy of my Curriculum Vitae summarizing my profile, skills, and contact details.
+            </p>
+            <div class="cv-meta-chips">
+              <span class="tech-tag">Format: PDF</span>
+            </div>
+          </div>
+
+          <div class="cv-actions">
+            <a href="documents/cv.pdf" download="Kavindu-Hansaka-CV.pdf" class="btn btn-primary btn-lg" id="cv-section-download">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV (PDF)</span>
+            </a>
+            <a href="documents/cv.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Preview PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Have a question, project idea, or opportunity? Reach out directly via email, social links, or the message form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info reveal">
+            <article class="glass-card contact-card">
+              <h3>Direct Contact Details</h3>
+              <p class="contact-lead">
+                Feel free to connect via email or follow my profiles on LinkedIn and GitHub.
+              </p>
+
+              <div class="contact-items">
+                <div class="contact-item">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:hansakak620@gmail.com" class="contact-value">hansakak620@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/kavindu-hansaka-09a5a4366" target="_blank" rel="noopener noreferrer" class="contact-value">
+                      linkedin.com/in/kavindu-hansaka-09a5a4366
+                    </a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-item-body">
+                    <span class="contact-label">GitHub</span>
+                    <a href="https://github.com/hansakak" target="_blank" rel="noopener noreferrer" class="contact-value">
+                      github.com/hansakak
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-quick-actions">
+                <a href="mailto:hansakak620@gmail.com?subject=Portfolio%20Inquiry" class="btn btn-primary">
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  <span>Email Directly</span>
+                </a>
+                <button type="button" id="copy-email-btn" class="btn btn-secondary">
+                  <span>Copy Email</span>
+                </button>
+              </div>
+              <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+            </article>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-wrap reveal">
+            <form id="contact-form" class="glass-card contact-form" novalidate>
+              <h3>Send a Message</h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name <span class="required">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                    required
+                  >
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address <span class="required">*</span></label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  >
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="Project inquiry, collaboration, or greeting"
+                  required
+                >
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="required">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here (minimum 10 characters)..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="contact-submit">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <span>Send Message</span>
+              </button>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">KH</span>
+        <div>
+          <p class="footer-name">Kavindu Hansaka</p>
+          <p class="footer-role">IT Student | Aspiring Software Developer</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Kavindu Hansaka. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button
+    type="button"
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
